@@ -56,7 +56,7 @@ STEP 5 — Test email is working
 ═══════════════════════════════════════════════════════
 
 Open your browser and go to:
-  http://localhost:5000/api/auth/test-email?to=shikhart042@gmail.com
+  https://campus-kart-9f04.onrender.com
 
 You should get: { "success": true, "message": "Test email sent..." }
 Check your inbox (and SPAM folder).

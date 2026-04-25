@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: process.env.REACT_APP_API_URL || 'https://campus-kart-9f04.onrender.com/api',
   headers: { 'Content-Type': 'application/json' },
 });
 
